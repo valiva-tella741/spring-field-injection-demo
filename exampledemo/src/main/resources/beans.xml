@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="account" class="com.example.exampledemo.modal.BankAccount">
+        <property name="bankAccountNumber" value="12345"/>
+        <property name="name" value="Valiva"/>
+        <property name="balance" value="50000"/>
+    </bean>
+
+   <bean id="bankService" class="com.example.exampledemo.service.BankService">
+       <property name="bankName" value="SBI"/>
+       <property name="bankPinCode" value="500001"/>
+
+       
+   </bean>
+
+</beans>
